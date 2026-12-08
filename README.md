@@ -16,6 +16,7 @@
 | 알고리즘 | [`algorithm/`](./algorithm) | 정렬, 탐색, DP, 그리디, 그래프 탐색, 복잡도 |
 | 보안 | [`security/`](./security) | XSS, CSRF, SQL Injection, 인증/인가, 암호화 |
 | 소프트웨어 설계 | [`software-engineering/`](./software-engineering) | OOP/SOLID, 디자인 패턴, 테스트, 아키텍처 |
+| 프레임워크 | [`framework/`](./framework) | Spring, JPA 같은 프레임워크의 내부 동작 (요청 처리 흐름, 트랜잭션, 영속성 컨텍스트) |
 | 언어 | [`language/`](./language) | 언어별 런타임/메모리 모델 (예: JS 이벤트 루프, JVM) |
 | 코딩테스트 | [`coding-test/`](./coding-test) | 백준, 프로그래머스, LeetCode 문제 풀이 (규칙은 폴더 README 참고) |
 

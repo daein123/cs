@@ -14,6 +14,7 @@ export const CATEGORIES = [
   { dir: 'algorithm', label: '알고리즘' },
   { dir: 'security', label: '보안' },
   { dir: 'software-engineering', label: '소프트웨어 설계' },
+  { dir: 'framework', label: '프레임워크' },
   {
     dir: 'language',
     label: '언어',
