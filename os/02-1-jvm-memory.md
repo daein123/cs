@@ -1,12 +1,12 @@
 ---
-title: JVM 메모리 영역과 바이트코드 (Counter로 따라가기)
-category: language
+title: 2-1. JVM 메모리 영역과 바이트코드 (Counter로 따라가기)
+category: os
 tags: [java, jvm, memory, stack, heap, method-area, bytecode, javap]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
-# JVM 메모리 영역과 바이트코드 (Counter로 따라가기)
+# 2-1. JVM 메모리 영역과 바이트코드 (Counter로 따라가기)
 
 > **한 줄 요약:** `javac`는 `.java`를 `.class`로 번역만 하고 메모리에는 아무것도 안 올린다. 실행하면 **클래스 로딩 → 메서드 영역·static**, **스레드 시작 → 스택**, **메서드 호출 → 프레임**, **`new` → 힙 객체** 순서로 생긴다.
 
@@ -117,7 +117,7 @@ JVM 명령어는 프레임 안의 **피연산자 스택**에 값을 올리고(pu
 | `return` | 프레임 제거, 호출한 곳으로 복귀 | |
 
 - **`this`가 0번 칸인 이유:** 인스턴스 메서드는 "어느 객체의 `count`인지" 알아야 해서 호출할 때 객체 주소를 0번 칸에 몰래 넘긴다. `static` 메서드는 객체 없이 부르므로 `this`가 없고 매개변수가 0번부터 시작한다.
-- **`total++`는 한 줄이 아니다:** `getstatic → iconst_1 → iadd → putstatic` 4개로 쪼개진다. 두 스레드가 `getstatic`으로 같은 0을 읽고 각자 1을 쓰면 결과는 2가 아니라 1이다. 이것이 [프로세스 vs 스레드](/os/process-vs-thread)에서 카운터가 20000이 안 나온 이유다.
+- **`total++`는 한 줄이 아니다:** `getstatic → iconst_1 → iadd → putstatic` 4개로 쪼개진다. 두 스레드가 `getstatic`으로 같은 0을 읽고 각자 1을 쓰면 결과는 2가 아니라 1이다. 이것이 [1. 프로세스 vs 스레드](/os/01-process-vs-thread)에서 카운터가 20000이 안 나온 이유다.
 
 ## 6. 스스로 답해보기
 
