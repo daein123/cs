@@ -24,6 +24,7 @@ export const CATEGORIES = [
       { prefix: 'js-', label: 'JS' },
     ],
   },
+  { dir: 'troubleshooting', label: '트러블슈팅' },
   {
     dir: 'coding-test',
     label: '코딩테스트',
