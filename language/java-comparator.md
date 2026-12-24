@@ -109,7 +109,7 @@ IllegalArgumentException: Comparison method violates its general contract!
 
 - [ ] `Comparable` vs `Comparator`
 - [ ] `Comparator.reverseOrder()`, `reversed()`
-- [ ] 안정 정렬과 `Arrays.sort`의 알고리즘 (Dual-Pivot Quicksort, TimSort)
+- [x] 안정 정렬과 `Arrays.sort`의 알고리즘 (Dual-Pivot Quicksort, TimSort) → [Arrays.sort 내부 동작](./java-arrays-sort.md)
 - [ ] 비교 함수의 일반 계약 (반사성, 대칭성, 추이성)
 
 ## 참고
