@@ -24,7 +24,14 @@ export const CATEGORIES = [
       { prefix: 'js-', label: 'JS' },
     ],
   },
-  { dir: 'troubleshooting', label: '트러블슈팅' },
+  {
+    dir: 'android-base',
+    label: '운동일지 앱 (Android_Base)',
+    children: [
+      { dir: 'android-base/troubleshooting', label: '트러블슈팅' },
+      { dir: 'android-base/learned', label: '배운 내용' },
+    ],
+  },
   {
     dir: 'coding-test',
     label: '코딩테스트',

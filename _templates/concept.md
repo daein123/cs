@@ -1,6 +1,6 @@
 ---
 title: 개념 이름
-category: network        # web | network | os | database | data-structure | algorithm | security | software-engineering | framework | language | troubleshooting
+category: network        # web | network | os | database | data-structure | algorithm | security | software-engineering | framework | language | android-base
 tags: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD

@@ -38,6 +38,7 @@ export default defineConfig({
   rewrites: {
     'README.md': 'index.md',
     'coding-test/README.md': 'coding-test/index.md',
+    'android-base/README.md': 'android-base/index.md',
   },
   srcExclude: ['node_modules/**'],
 

@@ -4,3 +4,4 @@ node_modules/
 # 빌드할 때 만들어지는 분야별 목차 페이지 (gen-category-index.mjs)
 /*/index.md
 /coding-test/*/index.md
+/android-base/*/index.md

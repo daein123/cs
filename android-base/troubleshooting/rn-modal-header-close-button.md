@@ -1,6 +1,6 @@
 ---
 title: 모달 제목 길이에 따라 닫기 버튼이 움직이는 문제
-category: troubleshooting
+category: android-base
 tags: [react-native, flexbox, layout, modal, align-self]
 created: 2026-12-21
 updated: 2026-12-21

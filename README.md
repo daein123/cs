@@ -18,7 +18,7 @@
 | 소프트웨어 설계 | [`software-engineering/`](./software-engineering) | OOP/SOLID, 디자인 패턴, 테스트, 아키텍처 |
 | 프레임워크 | [`framework/`](./framework) | Spring, JPA 같은 프레임워크의 내부 동작 (요청 처리 흐름, 트랜잭션, 영속성 컨텍스트) |
 | 언어 | [`language/`](./language) | 언어별 런타임/메모리 모델 (예: JS 이벤트 루프, JVM) |
-| 트러블슈팅 | [`troubleshooting/`](./troubleshooting) | 프로젝트에서 겪은 문제의 증상, 원인, 해결 과정 |
+| 운동일지 앱 | [`android-base/`](./android-base) | Android_Base 프로젝트의 트러블슈팅과 만들면서 배운 내용 |
 | 코딩테스트 | [`coding-test/`](./coding-test) | 백준, 프로그래머스, LeetCode 문제 풀이 (규칙은 폴더 README 참고) |
 
 ## 작성 규칙
@@ -26,7 +26,7 @@
 - 새 노트는 [`_templates/concept.md`](./_templates/concept.md)를 복사해서 시작합니다.
 - 파일명은 영어 kebab-case: `network/tcp-handshake.md`
 - 학습 순서가 있는 분야(`os/`)는 파일명과 제목 앞에 번호를 붙입니다: `01-process-vs-thread.md` / `1. 프로세스 vs 스레드`. 한 주제 분량이 많으면 `02-1-`, `02-2-`(제목 `2-1.`, `2-2.`)처럼 나눕니다. 번호는 두 자리로 써야 사이드바에서 10번 이후도 순서대로 정렬됩니다.
-- 폴더 깊이는 최대 2단계(분야/파일). 하위 폴더는 파일이 15개를 넘을 때만 만듭니다. 예외로 `coding-test/`는 플랫폼별 3단계입니다.
+- 폴더 깊이는 최대 2단계(분야/파일). 하위 폴더는 파일이 15개를 넘을 때만 만듭니다. 예외로 `coding-test/`는 플랫폼별, `android-base/`는 트러블슈팅/배운 내용으로 나눠 3단계입니다.
 - 분야가 겹치면 **본질이 있는 쪽**에 쓰고 다른 쪽에서 링크합니다.
   - 예: HTTP 프로토콜 자체는 `network/`, 브라우저가 HTTP를 어떻게 쓰는지는 `web/`
 - 그림은 Mermaid 코드블록(GitHub에서 바로 렌더링)으로 그립니다.
